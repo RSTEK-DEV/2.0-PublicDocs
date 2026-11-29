@@ -21,6 +21,8 @@ export const sidebar = [
 			{ label: 'O stand do empreendimento', link: '/docs-stand/stand-do-empreendimento/' },
 			{ label: 'Compartilhamento inteligente', link: '/docs-stand/compartilhamento/' },
 			{ label: 'Acompanhar', link: '/docs-stand/acompanhar/' },
+			{ label: 'Avisos no celular', link: '/docs-stand/avisos-no-celular/' },
+			{ label: 'Comunicados', link: '/docs-stand/comunicados/' },
 			{ label: 'Tabela de preços e simulação', link: '/docs-stand/tabela-de-precos-e-simulacao/' },
 			{ label: 'Playbook com IA', link: '/docs-stand/playbook/' },
 			{ label: 'Mídias pessoais', link: '/docs-stand/midias-pessoais/' },
